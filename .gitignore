@@ -1,0 +1,8 @@
+# 데이터·결과물 (원본 CSV는 저장소에 포함하지 않음)
+**/data/*.csv
+**/output/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
